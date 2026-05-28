@@ -1,0 +1,1 @@
+This repository contains the Python script (Ranking_Scheme.py) and necessary data (Ranking_data.csv) for the probabilistic ranking framework as described in the paper  'Mechanical Stability and Ductility of Binary FCC Intermetallic Alloys for Interconnect Applications'.
